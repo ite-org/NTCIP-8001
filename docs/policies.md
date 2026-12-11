@@ -262,7 +262,7 @@ The NTCIP effort recognizes three levels of standardization for its documents (o
 |**Last Reviewed/Updated:** |September 30, 2026                      |
 |**History:**               |Changed to semantic versioning in 2026  |
 
-All NTCIP documents will follow a common formulaic naming convention that will 
+All NTCIP documents will follow a common formulaic naming convention that will
 
 - Indicate that it is a part of the NTCIP family of standards
 - Provide a unique number that can be used to refer to the document content (regardless of approval stage or version number)

@@ -55,9 +55,6 @@ The NTCIP Coordinator is appointed through mutual agreement among the SDOs.
 
 #### Responsibilities {.body}
 
-!!! question
-    Added/Updated 4-9. Is this appropriate?
-
 The NTCIP Coordinator is responsible for:
 
 1. Managing projects
@@ -69,14 +66,15 @@ The NTCIP Coordinator is responsible for:
 3. Ensuring that documents are processed in a timely manner once submitted to the SDOs for UCD, ballot, or publication
 4. Maintain online membership attendance records for the JC and each NTCIP working group, visible to each group's respective membership so that each group can track attendance and participation by its members
 5. Maintaining a list of observing members who would like to be considered for voting membership for the NTCIP JC and each NTCIP working group, along with the intended interest category (user, producer, general interest)
-6. Notifying the relevant SDO when a JC voting member misses two consecutive meetings so that a warning can be issued to the voting member (with CC to JC chair)
-7. Notifying the relevant SDO when a JC voting member misses three consecutive meetings so that the member can be replaced
-8. Issuing warnings to any group voting member (with CC to group chairs) when a group voting member misses two consecutive meetings
-9. Notifying group member and group chairs when a voting member is to be transitioned to observer status due to inactivity
-10. Setting up meetings
-11. Assisting JC chair as needed
-12. Maintaining all necessary records for projects
-13. Maintaining a written record of all decisions made at JC and WG meetings
+6. Maintaining a list of willing candidates to serve as chair for the NTCIP JC and each NTCIP group
+7. Notifying the relevant SDO when a JC voting member misses two consecutive meetings so that a warning can be issued to the voting member (with CC to JC chair)
+8. Notifying the relevant SDO when a JC voting member misses three consecutive meetings so that the member can be replaced
+9. Issuing warnings to any group voting member (with CC to group chairs) when a group voting member misses two consecutive meetings
+10. Notifying group member and group chairs when a voting member is to be transitioned to observer status due to inactivity
+11. Setting up meetings
+12. Assisting JC chair as needed
+13. Maintaining all necessary records for projects
+14. Maintaining a written record of all decisions made at JC and WG meetings
 
 #### Termination {.body}
 
@@ -153,7 +151,7 @@ Within the NTCIP effort, most work is performed within groups. Only the membersh
 2. **Advisory Groups** are long-term groups formed to provide guidance and recommendations to its parent on issues that continually evolve (e.g., planning, coordination).
 3. **Ad-hoc Groups** are short-term groups formed to provide guidance and recommendations to its parent on specific issues that arise.
 
-Working Groups are responsible for preparing NTCIP publications assigned to it by the NTCIP JC. A working group may approve minor version updates to IFR documents. 
+Working Groups are responsible for preparing NTCIP publications assigned to it by the NTCIP JC. A working group may approve minor version updates to IFR documents.
 
 !!! note
     Working Groups can appoint a development team to assist the Editor in preparing new drafts (pre-releases) of a document; however, even patches are reviewed by the full working group prior to creating a full release.
@@ -165,9 +163,6 @@ Advisory and ad-hoc groups only provide advice on topics. The advice may be deli
 Working Groups are established by a [simple majority vote](general.md#terms) of the NTCIP JC. Advisory and ad-hoc groups are established by the chairs of the NTCIP JC and its WGs, respectively.
 
 #### Membership in Working Groups {.body}
-
-!!! question
-    Based on discussions; for review.
 
 The NTCIP Coordinator is responsible for publicizing working groups to promote membership within the group whenever:
 
@@ -183,16 +178,13 @@ Each working group must be composed of the following voting membership interest 
 - Producers (private product developers for the standard, including either side of an interface as discussed)
 - General Interest (neither of the above for that working group; this generally includes consultants and academics)
 
-Each interest category must be assigned the same number of voting positions within the working group; the number of voting positions within the working group must be determined by the NTCIP JC and must include at least two (2) voting positions for each interest category. Any working group that does not have at least two (2) voting positions filled for each interest category will be considered inactive until the limitation is resolved.
+Each interest category must be assigned the same number of voting positions within the working group; the number of voting positions within the working group must be determined by the NTCIP JC and should include at least three (3) voting positions for each interest category. Any working group that does not have at least two (2) voting positions filled for each interest category will be considered inactive until the limitation is resolved.
 
 When expressing interest in a working group, the participant must assert their interest category. Any member of a working group may appeal the validity of an interest category assertion of another member; in this case, the appeal must be considered by the working group co-chairs, the NTCIP JC chair, the NTCIP Coordinator, and the SDOs to make a final determination of the participant's interest category.
 
 NTCIP working group meetings must be open meetings that can be attended by any interested party. These parties are encouraged to register with the NTCIP Coordinator as observers or liaisons to participate in discussions and receive meeting announcements.
 
 #### Membership in Advisory and Ad-hoc Groups {.body}
-
-!!! question
-    Based on discussions; for review.
 
 Each advisory and ad-hoc group must be composed of voting positions as determined by its parent group.
 
@@ -216,10 +208,11 @@ Each group generally operates by consensus. Specifically, issues about the text 
 
 #### Terminating groups {.body}
 
-At any time, the NTCIP JC can suspend or terminate a group by a simple majority vote.
+The NTCIP JC can suspend or terminate a group by the following actions:
 
-!!! question
-    Should this be a two-thirds majority vote?
+1. Notify the group in writing of the proposal to suspend or terminate the group,
+2. Waiting a minimum of 30 days for the group to respond and provide a written response,
+3. If the group does not respond, or if the response is not satisfactory, the NTCIP JC can vote to suspend or terminate the group by a simple majority vote.
 
 ### JC Leadership {.body}
 
@@ -230,8 +223,8 @@ At any time, the NTCIP JC can suspend or terminate a group by a simple majority 
 
 #### Assignment {.body}
 
-!!! question "Discussion"
-    This is a significant change from the draft MOU; for review.
+!!! question "NTCIP JC Discussion"
+    For review.
 
 Each of the three SDOs must be assigned one NTCIP Leadership role. The NTCIP Leadership roles consist of a Chair, a Senior Vice-Chair, and a Junior Vice-Chair, with positions rotating among the three SDO assignees every two years, resulting in a 6-year cycle.
 
@@ -264,9 +257,6 @@ In all cases, the Chair must take the lead in these activities. The Senior Vice-
 
 #### Termination {.body}
 
-!!! question
-    For review.
-
 At the end of every two years, the NTCIP Leadership Role must rotate such that the Chair must transition to the Junior Vice-Chair, the Junior Vice-Chair will transition to the Senior Vice-Chair, and the Senior Vice-Chair will transition to the Chair. If an SDO has left their seat empty for more than 6 months at the time of rotation, their position will be assigned to the Junior Vice Chair. If this condition applies to multiple SDOs, the Junior Vice Chair will be assigned to the SDO with the longest consecutive period of vacancy. These rules can be varied by the joint decision of the SDOs.
 
 The assignee to a NTCIP Leadership Role can resign or be replaced by their appointing SDO at any time.
@@ -297,18 +287,18 @@ NTCIP JC members are responsible for participating in meetings. SDOs are respons
 
 In addition to participating in meetings, NTCIP JC members are responsible for:
 
-- Participating in discussions within the JC, 
-- Reviewing documents, 
-- Providing comments, 
-- Casting votes, and 
+- Participating in discussions within the JC,
+- Reviewing documents,
+- Providing comments,
+- Casting votes, and
 - Informing the NTCIP Coordinator of any changes to their contact or employment information.
 
 #### Alternates {.body}
 
-!!! question "Discussion"
-    This is a significant change from the draft MOU; for review.
+!!! question "NTCIP JC Discussion"
+    For review.
 
-A voting member of the NTCIP JC may designate an alternate member to represent and vote for the voting member if the assigned voting member is unavailable for a meeting. The alternate member must not be employed from an organization already represented by another voting member or alternate in attendance and must meet any additional requirements imposed by the respective SDO (e.g., An SDO could require that the alternate member work in the public or private sector).
+A voting member of the NTCIP JC may designate an alternate member to represent and vote for the voting member if the assigned voting member is unavailable for a meeting. The alternate member must be employed by the same organization as the voting member and must meet any additional requirements imposed by the respective SDO. Advance notice of the alternate member should be provided as a courtesy but is not required (e.g., in case of an emergency).
 
 A voting member must not be allowed to rely upon an alternate member at two consecutive meetings.
 
@@ -316,28 +306,28 @@ A voting member must not be allowed to rely upon an alternate member at two cons
     While the SDOs are allowed to establish their own alternate member policies, the goal is for SDOs to appoint voting members who will personally attend most meetings of the NTCIP JC. The alternate member policy is to allow for exceptional cases and reliance on alternate members at consecutive meetings is discouraged.
 
 !!! example
-    
+
     :octicons-check-circle-fill-16:{.checkmark} Meeting 1: Voting member is present. <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 2: Voting member assigns alternate. <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 3: Voting member is present. <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 4: Voting member assigns alternate. <br/>
-     
+
     :octicons-check-circle-fill-16:{.checkmark} Meeting 1: Voting member is present. <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 2: Voting member assigns alternate. <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 3: Voting member is absent; alternate not allowed. (SDO should warn the voting member that their voting membership is in jeopardy) <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 4: Voting member is present. <br/>
-     
+
     :octicons-check-circle-fill-16:{.checkmark} Meeting 1: Voting member is present. <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 2: Voting member absent; alternate not assigned. <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 3: Voting member assigns alternate. (SDO should warn the voting member that their voting membership is in jeopardy) <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 4: Voting member is present. <br/>
-          
+
     :octicons-check-circle-fill-16:{.checkmark} Meeting 1: Voting member is present. <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 2: Voting member assigns alternate. <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 3: Voting member is absent; alternate not allowed. (SDO should warn the voting member that their voting membership is in jeopardy) <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 4: Voting member assigns alternate. <br/>
     :octicons-no-entry-16:{.xmark} SDO is encouraged to remove the voting member at the end of Meeting 4<br/>
-     
+
 #### Termination {.body}
 
 A member of the NTCIP JC can resign or be replaced by their appointing SDO at any time. SDOs are encouraged to remove a voting member who frequently misses meetings.
@@ -351,15 +341,23 @@ A member of the NTCIP JC can resign or be replaced by their appointing SDO at an
 
 #### Assignment {.body}
 
-The NTCIP JC Chair must appoint a chair and a vice-chair for each new NTCIP group established by the NTCIP JC and must fill any vacancies in existing groups.
+The NTCIP JC Chair must appoint two chairs for each new NTCIP group established by the NTCIP JC and must fill any vacancies in existing groups.
 
-Chairs and vice-chairs are typically voting members of the group that they lead, but are not required to be voting members. 
+The chairs should coordinate with each other to determine whether they would prefer to operate as a pair of co-chairs or a chair and a vice-chair.
+
+|**Co-chairs**|**Chair and Vice-Chair**|
+|------------|------------------------|
+|Co-chairs are jointly responsible for the group.|The chair is ultimately responsible for thr group.|
+|Co-chairs coordinate their activities with each other.|The chair delegates activities to the vice-chair as deemed appropriate by the chair.|
+|Co-chairs are expected to share the work load evenly.|The chair should assume most of the work load|
+|Duration of their terms may be defined.|Duration of terms and the rotation cycle must be defined.|
+
+The chairs will notify the WG of their preference and must allow the WG to vote on the structure they prefer and the duration of their terms. The length of term should consider the ability of the chairs to volunteer their time and the timeline of the group's work.
+
+The chairs are typically voting members of the group that they lead, but are not required to be voting members (e.g., if a chair changes their interest category, the chair can transition to a non-voting observer while retaining the role of chair).
 
 !!! example
     A chair who is a voting member can change their employment and as a consequence change their interest category. If there is no empty voting position for the new interest category, the chair can transition to a non-voting observer while retaining the chair role.
-
-!!! question
-    Should there be a defined term? Should the Vice-Chair become the Chair at the end of the term?
 
 #### Responsibilities {.body}
 
@@ -381,10 +379,16 @@ In all cases, the Chair takes the lead in these activities. The Vice-Chair assis
 
 #### Termination {.body}
 
-A chair or vice-chair of an NTCIP group can resign at any time. The NTCIP JC Chair can remove the chair or vice-chair from their role at any time.
+A chair or vice-chair of an NTCIP group can resign at any time. 
 
-!!! question
-    Technically, this would allow a new NTCIP JC Chair to clean house and remove all current group chairs and vice-chairs. Is this appropriate? Maybe we say that the chair or vice-chair can be removed from their role at any time by simple majority vote among the NTCIP JC Chair, Senior Vice-Chair, and Junior Vice-Chair.
+A group chair can be removed from their role as follows:
+
+1. Either the NTCIP JC or the group can recommend their removal by a simple majority vote. 
+2. The NTCIP JC chair reviews the recommendation and makes a final decision.
+3. The NTCIP JC chair takes action and notifies the following of the action taken (including the reason for the action):
+    - the group,
+    - the NTCIP JC members, and
+    - the SDOs.
 
 ### NTCIP Group Members {.body}
 
@@ -396,34 +400,28 @@ A chair or vice-chair of an NTCIP group can resign at any time. The NTCIP JC Cha
 #### Member Assignment {.body}
 
 !!! question "For JC Discussion"
-    Voting membership on the WGs has become an issue. They are incompatible with the proposed IFR approval process because ANSI requires safety-related standards to have no more than 1/3 of the vote reserved for any interest category. We currently only divide between public and private sector - at best achieving 50% balance. In addition, concerns have been raised about the opaque nature in which members are appointed and there have been significant problems in achieving quorum at times, which delays the work. The following represents the consensus of the WG but needs review by the JC.
+    This changes voting membership within WGs to better align with ANSI requirements so that WGs can approve minor revisions and patches to safety-related standards.
 
-Membership within each group is assigned to an individual. 
+Membership within each group is assigned to an individual.
 
 ##### Voting Membership {.body}
 
-The number of voting positions within a group are established by the NTCIP JC. 
+The number of voting positions within a group are established by the NTCIP JC.
 
-!!! question
-    The previous rules had the co-chairs proposing voting members and the JC chair approving. The following is what I think we agreed to in discussions. Please review and let me know if we should revise.
-
-The initial assignment of voting members to fill these positions must be performed jointly by the NTCIP JC chair and the group's co-chairs. Subsequent assignments of vacancies are performed by the group's co-chairs. In all cases, the assignments must:
+The initial assignment of voting members to fill these positions must be performed NTCIP JC chair with the advice and consent of the group's chairs and the NTCIP JC Senior and Junior Vice-Chairs. Subsequent assignments of vacancies are performed by the group's co-chairs. In all cases, the assignments must:
 
 - Ensure the members fulfill the requirements for the position, including that the proposed member:
     - Represents the interest category associated with the voting position (e.g., only users can be assigned to a user position)
     - Does not represent the same organization as another voting member
     - Does not have a conflict of interest
 - Prefer members who:
-    - Have indicated a willingness to serve 
+    - Have indicated a willingness to serve
     - Have demonstrated a record of meeting attendance
     - Represent significant perspectives of the ITS industry not otherwise represented in the voting membership (e.g., if this limitation was not otherwise listed, the perspectives of a single project could be over-represented by appointing representative from its associated state agencies, local agencies, consultants, manufacturers, etc.)
     - Who are not being directly or indirectly funded by an entity, other than their employer, to perform a key role (e.g., editor) for the group.
 
 !!! example
     It is preferred to avoid assigning voting membership to a consultant who has been hired to be the editor of the document that the group is developing. Consultants who are not being funded as editor for the current document can be assigned as a general interest voting member without any bias. If a chair has difficulty in filling a voting position for the interest category of the editor, the chair can assign the editor to that empty position.
-
-!!! question
-    We talked about having terms; here is my proposed text. Please review.
 
 A normal term for a voting member is three (3) years. The chair may establish a shorter term for a voting member at the start of a new term. Voting members may be reappointed to additional terms; there are not any term limits.
 
@@ -436,7 +434,7 @@ Liaisons from other organizations must be recognized when appointed by other org
 
 ##### Observer Membership {.body}
 
-Any entity can participate at any meeting as an observer. 
+Any entity can participate at any meeting as an observer.
 
 #### Responsibilities {.body}
 
@@ -461,21 +459,18 @@ A voting member of an NTCIP group may designate an alternate member to represent
 3. Not have a conflict of interest
 4. Count towards quorum and voting results (when not abstaining)
 
-Alternate members that are not employed by the same organization as the voting member must be designated in advance of the meeting; self-declared alternates at the meeting are only allowed when employed by the same organization as the voting member. 
+Alternate members that are not employed by the same organization as the voting member must be designated in advance of the meeting; self-declared alternates at the meeting are only allowed when employed by the same organization as the voting member.
 
 Attendance by an alternate member does not count towards the voting member's attendance.
 
-!!! question
-    For review.
-
 !!! example
-    
+
     :octicons-check-circle-fill-16:{.checkmark} Meeting 1: Voting member is present. <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 2: Voting member assigns alternate. <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 3: Voting member assigns alternate. (attendance warning should be issued, but no removal) <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 4: Voting member assigns alternate. <br/>
     :octicons-no-entry-16:{.xmark} Voting member automatically transitions to observer at the end of Meeting 4 with opportunity to appeal<br/>
-     
+
     :octicons-check-circle-fill-16:{.checkmark} Meeting 1: Voting member is present. <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 2: Voting member assigns alternate. <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 3: Voting member assigns alternate. (attendance warning should be issued, but no removal)<br/>
@@ -488,7 +483,7 @@ Attendance by an alternate member does not count towards the voting member's att
     :octicons-check-circle-fill-16:{.checkmark} Meeting 4: Voting member is present. <br/>
     :octicons-check-circle-fill-16:{.checkmark} Meeting 5: Voting member assigns alternate. <br/>
     :octicons-no-entry-16:{.xmark} Voting member automatically transitions to observer at the end of Meeting 5 with opportunity to appeal<br/>
-   
+
 #### Terminating Voting Membership {.body}
 
 !!! question
@@ -613,12 +608,12 @@ In concept, the process of creating a standard is straightforward: a specificati
 2. the need to consider the interests of all of the affected parties;
 3. the importance of establishing widespread community consensus; and
 4. the difficulty of evaluating the utility of a particular specification.
- 
+
 All revisions should consider the questions raised in [Annex C](revision-guidance.md).
 
 #### Goals {.body}
 
-The goals of the NTCIP Standards Process are:  
+The goals of the NTCIP Standards Process are:
 
 1. technical excellence;
 2. clear, concise, and easily understood documentation;
@@ -632,12 +627,13 @@ From its inception, the NTCIP project has been, and is expected to remain, an ev
 ### Document Approval Processes {.body}
 
 To understand the NTCIP development and approval processes, it is important to distinguish among three orthogonal concepts:
+
 - The intended [type of NTCIP document](policies.md#types-of-documents) to be produced, such as a technical specification, an informational report, etc.
 - The development process that define the mechanics of producing draft documents. For example, [NTCIP 8002](https://ite-org.github.io/NTCIP-8002/) defines how MS Word can be used whereas [NTCIP 8008](https://ite-org.github.io/NTCIP-8008/) defines a more agile approach that uses GitHub.
 - The [NTCIP standardization levels](policies.md#standardization-levels), which are associated with approval procedures.
 
 All types of NTCIP documents (e.g., technical specifications, informational reports) intended for publication can use either of the development processes and target any of the standardization levels. Likewise, either development processes can be used to produce documents at any of the standardization levels.
 
-The NTCIP has three [standardization levels](policies.md#standardization-levels). The Interim Document for Field Release (IFR) has its own approval procedure while the Recommended Standard (RS) is an interim step of the full standardization procedure. 
+The NTCIP has three [standardization levels](policies.md#standardization-levels). The Interim Document for Field Release (IFR) has its own approval procedure while the Recommended Standard (RS) is an interim step of the full standardization procedure.
 
 </div>

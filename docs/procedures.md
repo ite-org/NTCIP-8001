@@ -23,19 +23,13 @@ Much of the work of the NTCIP JC occurs in meetings. Meetings may take place in 
 
 The NTCIP Coordinator must announce every meeting of the NTCIP JC in coordination with the NTCIP JC chair. The announcement must include the date, time, location, and agenda.
 
-!!! question
-    For review
-
-Virtual meetings are to be announced at least two weeks in advance of the meeting. In-person meetings are to be announced at least six weeks in advance of the meeting.
+Virtual meetings are to be announced at least two weeks in advance of the meeting. In-person meetings are to be announced at least eight weeks in advance of the meeting. The number of in-person meetings expected in a calendar year must be announced by October 1 of the previous year.
 
 Announcements must be made using the designated communication channels established for the NTCIP JC.
 
 #### Parliamentary authority {.body}
 
-The parliamentary authority of the NTCIP JC follows Robert's Rules of Order Newly Revised (RONR). RONR governs in all cases to which they are applicable and in which they are not inconsistent with this policies, processes and procedures document.
-
-!!! question
-    Do we want to soften this language? Robert's rules are rather strict and constraining, and in practice are not being followed that way in hardly any of the SDOs. Perhaps something like NTCIP groups are generally governed by consensus processes and rely on Robert's Rules of Order Newly Revised (RONR) when resolving conflicts and taking votes.
+The parliamentary authority of the NTCIP JC follows Robert's Rules of Order Newly Revised (RONR) as a guide. RONR ultimately governs in all cases to which they are applicable and in which they are not inconsistent with this policies, processes and procedures document.
 
 ### NTCIP JC voting procedures {.body}
 
@@ -58,15 +52,6 @@ Unless otherwise specified, votes must be taken by [simple majority](general.md#
     - Approval of an Interim Document for Field Release (IFR)
     - [Creation of a new NTCIP group](procedures.md#creating-an-ntcip-group)
     - Removal of a NTCIP group chair or NTCIP group vice-chair
-
-!!! question
-    Are there any cases where we want to specify other measures, such as:
-
-    - absolute majority: i.e., >50% of the voting membership (we would need to clarify what happens with an empty seat)
-    - majority of those present: i.e., >50% of the voting members present at the meeting (which should probably be = to absolute majority with the exception of empty seats in the case of electronic ballots)
-
-!!! question
-    Review the following three ways to initiate a vote. Are they all valid?
 
 #### JC Chair initiated votes {.body}
 
@@ -182,9 +167,6 @@ If the vote fails, the NTCIP JC will provide direction on how to proceed. This d
 
 #### NTCIP JC Vacancies {.body}
 
-!!! question
-    I am not sure where this text came from. Do we want to keep?
-
 |**Parameter**              |**Value**                               |
 |---------------------------|----------------------------------------|
 |**Effective Date:**        |September 30, 2017                      |
@@ -212,21 +194,15 @@ Much of the work of NTCIP groups occur in meetings. Meetings may take place in a
 
 #### Announcement of meetings {.body}
 
-The NTCIP Coordinator must announce every meeting of each NTCIP group in coordination with the respective chair. The announcement must include the date, time, location, and agenda. 
+The NTCIP Coordinator must announce every meeting of each NTCIP group in coordination with the respective chair. The announcement must include the date, time, location, and agenda.
 
-!!! question
-    For review
-
-Virtual meetings are to be announced at least two weeks in advance of the meeting. In-person meetings are to be announced at least six weeks in advance of the meeting.
+Virtual meetings are to be announced at least two weeks in advance of the meeting. In-person meetings are to be announced at least eight weeks in advance of the meeting. The number of in-person meetings expected in a calendar year must be announced by October 1 of the previous year.
 
 Announcements must be made using the designated communication channels established for the NTCIP group.
 
 #### Parliamentary authority {.body}
 
-The parliamentary authority of an NTCIP group follows Robert's Rules of Order Newly Revised (RONR). RONR governs in all cases to which they are applicable and in which they are not inconsistent with the policies, processes, and procedures defined in this document.
-
-!!! question
-    Do we want to soften this language? Robert's rules are rather strict and constraining, and in practice are not being followed that way in hardly any of the SDOs. Perhaps something like NTCIP groups are generally governed by consensus processes and rely on Robert's Rules of Order Newly Revised (RONR) when resolving conflicts and taking votes.
+The parliamentary authority of an NTCIP group follows Robert's Rules of Order Newly Revised (RONR) as a guide. RONR ultimately governs in all cases to which they are applicable and in which they are not inconsistent with the policies, processes, and procedures defined in this document.
 
 Acceptance Actions Between Meetings of the NTCIP WG: Acceptance actions by the NTCIP WG are those when a vote is taken to accept a WGD as a pUCD, pRS or pRE. Typically, acceptance actions are completed as part of an NTCIP WG meeting. There are circumstances, however, when the NTCIP WG may determine that it is prudent to complete an acceptance action outside of a meeting. This may be done because the NTCIP WG members need more time to review a proposed document before voting, there are not enough voting members at the meeting to perform the vote, or some other reason. In such cases, an electronic ballot may be used outside of the NTCIP WG meeting as follows:
 
@@ -253,7 +229,7 @@ For votes conducted within a group meeting, members who are unable to attend may
 
 For votes conducted within a group meeting, a ballot cast may be from the voting member or the voting member's designated alternate, if the voting member is not present. [Proxy votes](general.md#terms) are not allowed.
 
-Unless otherwise specified, votes must be taken by [simple majority](general.md#terms). 
+Unless otherwise specified, votes must be taken by [simple majority](general.md#terms).
 
 !!! note
     The following actions vary from a simple majority.
@@ -262,14 +238,11 @@ Unless otherwise specified, votes must be taken by [simple majority](general.md#
     - Approval of a pre-Interim Document for Field Release (pIFR) for a new major version
     - Approval of an Interim Document for Field Release (IFR) for a minor version or patch version
 
-!!! question
-    Review the following ways to initiate a vote. Are they all valid?
-
 #### Group chair initiated votes {.body}
 
 The chair of the NTCIP group may initiate a vote on an issue according to the following procedure:
 
-1. The chair must identify the question to be asked and the ballot method to use (e.g., electronic or in-person). The information must be sent to the NTCIP Coordinator. 
+1. The chair must identify the question to be asked and the ballot method to use (e.g., electronic or in-person). The information must be sent to the NTCIP Coordinator.
 2. The question will be announced to the voting membership either:
     - as an agenda item for the next meeting and followed by a period of discussion and voting at the meeting
     - via electronic means and followed by a minimum period of 30 days of discussion and two-weeks of voting
@@ -278,11 +251,11 @@ The chair of the NTCIP group may initiate a vote on an issue according to the fo
 
 A sub-group of the NTCIP group may initiate a vote within the NTCIP group as a part of a task to which it has been assigned according to the following procedure:
 
-1. A motion must be made by a voting member of the sub-group to advance a report or document to its next stage through a vote by the NTCIP group. 
+1. A motion must be made by a voting member of the sub-group to advance a report or document to its next stage through a vote by the NTCIP group.
 2. The motion must be seconded.
 3. The motion must pass within the sub-group by the required majority.
 4. The request for a vote within the NTCIP group must be recorded and communicated to the NTCIP group chair and NTCIP Coordinator.
-5. The NTCIP group chair must identify the ballot method to use (e.g., electronic or in-meeting). The information must be sent to the NTCIP Coordinator. 
+5. The NTCIP group chair must identify the ballot method to use (e.g., electronic or in-meeting). The information must be sent to the NTCIP Coordinator.
 6. The question will be announced to the NTCIP group voting membership either:
     - as an agenda item for the next meeting at least two weeks in advance of the meeting and followed by a period of discussion and voting at the meeting
     - via electronic means and followed by a minimum period of 30 days of discussion and two-weeks of voting
@@ -291,7 +264,7 @@ A sub-group of the NTCIP group may initiate a vote within the NTCIP group as a p
 
 A voting member of the NTCIP group may request to initiate a vote on any issue according to the following procedure:
 
-1. A motion must be made by a voting member of the NTCIP group that states the question to be asked and the ballot method to use (e.g., electronic or in-person). The motion may be made at a meeting or via electronic means. 
+1. A motion must be made by a voting member of the NTCIP group that states the question to be asked and the ballot method to use (e.g., electronic or in-person). The motion may be made at a meeting or via electronic means.
 2. The motion must be seconded.
 3. The motion must pass by simple majority.
 4. The question will be announced to the voting membership either:
@@ -334,9 +307,6 @@ In addition to internal group discussions, the group is responsible for collecti
 - In the traditional standards development process, the NTCIP JC approves a UCD, which represents a substantially complete draft, with a defined commenting period. All written comments received during this period are carefully managed and formal responses are prepared. Comments may be sent directly to the group or forwarded through SDO Staff to the group. The group is responsible for adjudicating the comments and preparing formal responses, which are recorded by the editor and managed by the NTCIP Coordinator.
 - In the online standards development process, the document is always available online and its associated GitHub environment allows for the submission of comments (a.k.a., issues) at any time. These comments and responses are managed by the GitHub environment automatically. Prior to approval, the document is released as a "-ucd" pre-release version for a minimum of 30 days.
 
-!!! question
-    I added a "-ucd" pre-release to be used as a warning of a pending approval period and asking for final comments with a minimum 30-day window. Is this appropriate?
-
 The development team collects, organizes, and proposes responses for all comments received during the commenting period. The comments may be editorial, technical, simple or substantial in nature. All proposed responses shall be reviewed by the WG for consensus. A comment may be “rejected” based on the consensus of the group. Some of the reasons that a comment may be rejected are that the group may disagree technically with the proposed change, the group may decide that the proposed change is out of scope for the work item being developed, or the comment may not be suitable because of other corrective actions taken by the group. A comment is “accepted” when it is the consensus of the group that the suggested change or issue is appropriate. Often, comments submitted include suggested changes to the text of the standard. Such changes are taken as recommendations but the group may accept the comment but modify the corrective measures suggested (i.e., "accepted as modified"). The adjudications of the comments must be posted on the GitHub repository, provided directly to the commenter(s), recorded otherwise within the NTCIP records, or some combination thereof.
 
 #### Group approves document for next stage {.body}
@@ -361,7 +331,7 @@ This section contains the procedures of the SDOs.
 
 #### SDOs distribute document {.body}
 
-At defined stages, the NTCIP SDOs distribute the document to the members of their organizations for industry review. 
+At defined stages, the NTCIP SDOs distribute the document to the members of their organizations for industry review.
 
 The exact procedures for distribution of a traditional document are defined by the SDOs themselves. In the case of an online document, the UCD is considered distributed when its release on the website is updated to a "-ucd" pre-release version.
 
@@ -380,10 +350,79 @@ The procedure for approving an NTCIP standard is followed to produce a full stan
 !!! question
     Replace the following with a GraphViz figure
 
-<figure markdown>
-![Standards development process](assets/img/standards-process.png)
-<figcaption>Figure 3: Standards development process</figcaption>
-</figure>
+```mermaid
+flowchart TB
+    %% Left column
+    n1((1))
+    assign["JC Assigns a Standards<br/>Work Item to a WG"]
+    n2((2))
+    wgd["WG Prepares<br/>Working Group Draft<br/>(WGD) Standards"]
+    n3((3))
+    pucd["WG Prepares<br/>Proposed User Comment Draft<br/>(pUCD) Standard"]
+    n4((4))
+    review_pucd["JC Reviews pUCD"]
+    n5((5))
+    accept_pucd{"JC Accepts pUCD<br/>as User Comment<br/>Draft (UCD) Std"}
+    proceed1["Proceed as<br/>Directed by JC"]
+    n6((6))
+    distribute_ucd["SDOs Distribute<br/>UCD for Review and<br/>Solicits Comments"]
+    n7((7))
+    resolve["WG Collects and<br/>Resolves Comments"]
+
+    %% Right column
+    n8((8))
+    prs["WG Prepares<br/>Proposed Recommended<br/>Standard (pRS)"]
+    n9((9))
+    review_prs["JC Reviews pRS"]
+    n10((10))
+    accept_prs{"JC Accepts pRS<br/>as Recommended<br/>Standard (RS)"}
+    proceed2["Proceed as<br/>Directed by JC"]
+    n11((11))
+    distribute_rs["SDOs Distribute<br/>RS for Review"]
+    n12((12))
+    approve{"NTCIP SDOs<br/>Approve Standard"}
+    proceed3["Proceed as<br/>Directed by JC"]
+    n13((13))
+    publish["Publish Jointly<br/>Approved Standard"]
+
+    %% Left column flow
+    n1 --> assign
+    assign --> n2 --> wgd
+    wgd --> n3 --> pucd
+    pucd --> n4 --> review_pucd
+    review_pucd --> n5 --> accept_pucd
+    accept_pucd -->|N| proceed1
+    accept_pucd -->|Y| distribute_ucd
+    n6 --> distribute_ucd
+    distribute_ucd --> n7 --> resolve
+
+    %% Connection from left to right
+    resolve --> n8
+
+    %% Right column flow
+    n8 --> prs
+    prs --> n9 --> review_prs
+    review_prs --> n10 --> accept_prs
+    accept_prs -->|N| proceed2
+    accept_prs -->|Y| distribute_rs
+    n11 --> distribute_rs
+    distribute_rs --> n12 --> approve
+    approve -->|N| proceed3
+    approve -->|Y| publish
+    n13 --> publish
+
+    %% Styling
+    classDef process fill:#4A90D9,stroke:#2E5A8C,color:#fff
+    classDef decision fill:#5BC0DE,stroke:#2E6E8A,color:#000
+    classDef marker fill:#7CB342,stroke:#558B2F,color:#fff
+    classDef side fill:#4A90D9,stroke:#2E5A8C,color:#fff
+
+    class assign,wgd,pucd,review_pucd,distribute_ucd,resolve,prs,review_prs,distribute_rs,publish process
+    class accept_pucd,accept_prs,approve decision
+    class n1,n2,n3,n4,n5,n6,n7,n8,n9,n10,n11,n12,n13 marker
+    class proceed1,proceed2,proceed3 side
+```
+<figure><figcaption>Figure 1: Standards development process</figcaption></figure>
 
 1. The [NTCIP JC assigns a work item to a WG](procedures.md#jc-assigns-a-work-item-to-a-wg)
 2. [WG drafts/revises document](procedures.md#group-draftsrevises-document)
@@ -427,9 +466,66 @@ The basic IFR approval procedure is as follows:
 !!! question
     Replace the following with a GraphViz figure
 
-<figure markdown>
-![IFR approval process](assets/img/ifr-process.png)
-<figcaption>Figure 2: IFR approval process</figcaption>
-</figure>
+```mermaid
+flowchart LR
+    n1_start((1))
+    cont{Continue}
+    revise[Revise<br/>Document]
+    back_comp{Backward<br/>compatible}
+    any_new{Any New<br/>feature}
+    
+    jc_vote[JC vote]
+    wg_vote1[WG vote]
+    wg_vote2[WG vote]
+    
+    maj_check{>= 2/3 in<br/>favor}
+    minor_check{>= 2/3 in<br/>favor}
+    patch_check{>= 2/3 in<br/>favor}
+    
+    major_ifr[/New major<br/>version IFR/]
+    minor_ifr[/New Minor<br/>Version IFR/]
+    patch_ifr[/New Patch<br/>IFR/]
+    
+    n1_major((1))
+    n1_minor((1))
+    n1_patch((1))
+    end_node(( ))
+
+    n1_start --> cont
+    cont -->|Y| revise
+    cont -->|N| end_node
+    revise --> back_comp
+    
+    back_comp -->|N| jc_vote
+    jc_vote --> maj_check
+    maj_check -->|Y| major_ifr
+    maj_check -->|N| n1_major
+    
+    back_comp -->|Y| any_new
+    
+    any_new -->|Y| wg_vote1
+    wg_vote1 --> minor_check
+    minor_check -->|Y| minor_ifr
+    minor_check -->|N| n1_minor
+    
+    any_new -->|N| wg_vote2
+    wg_vote2 --> patch_check
+    patch_check -->|Y| patch_ifr
+    patch_check -->|N| n1_patch
+
+    %% Styling to approximate the original
+    classDef decision fill:#C65D1E,stroke:#8B3E0F,color:#fff
+    classDef process fill:#C65D1E,stroke:#8B3E0F,color:#fff
+    classDef output fill:#C65D1E,stroke:#8B3E0F,color:#fff
+    classDef marker fill:#fff,stroke:#C65D1E,color:#000
+    classDef endNode fill:#000,stroke:#000,color:#fff
+
+    class cont,back_comp,any_new,maj_check,minor_check,patch_check decision
+    class revise,jc_vote,wg_vote1,wg_vote2 process
+    class major_ifr,minor_ifr,patch_ifr output
+    class n1_start,n1_major,n1_minor,n1_patch marker
+    class end_node endNode
+```
+<figure><figcaption>Figure 2: IFR approval process</figcaption></figure>
 
 </div>
