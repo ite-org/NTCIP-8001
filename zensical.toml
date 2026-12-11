@@ -51,7 +51,8 @@ nav = [
   { "3 Processes" = "processes.md" },
   { "4 Procedures" = "procedures.md" },
   { "A Proposed Updates" = "proposed-updates.md" },
-  { "B Withdrawn/Superseded" = "withdrawn-and-superseded.md" }
+  { "B Withdrawn/Superseded" = "withdrawn-and-superseded.md" },
+  { "C Revision Guidance" = "revision-guidance.md" }
 ]
 
 # With the "extra_css" option you can add your own CSS styling to customize

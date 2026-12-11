@@ -1,6 +1,6 @@
-<div class="section-1" markdown="1">
+<div class="section-2" markdown="1">
 <style>
-  .section-1 { counter-set: section 1; }
+  .section-2 { counter-set: section 2; }
 </style>
 
 # Withdrawn and Superseded Items {.annex}

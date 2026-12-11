@@ -235,9 +235,6 @@ Acceptance Actions Between Meetings of the NTCIP WG: Acceptance actions by the N
 3. The motion must pass by simple majority.
 4. No split vote between a meeting and electronic voting is allowed. All voting must take place during a meeting NTCIP WG or electronically outside of the meeting but not both.
 
-!!! question
-    Should we move common text (e.g., simple majority) to a different section and then reference where needed?
-
 ### NTCIP group voting procedures {.body}
 
 |**Parameter**              |**Value**                               |
@@ -314,11 +311,16 @@ A voting member of the NTCIP group may request to initiate a vote on any issue a
 |**Effective Date:**        |September 30, 2026                      |
 |**Last Reviewed/Updated:** |September 30, 2026                      |
 
-After a work item proposal has been approved, the designated group begins the task of creating the draft document and building consensus based on the input from the group members. Often, a paid consultant serves as the editor; although, the work may also be done on a volunteer basis by group members.
+After a work item proposal has been approved, the designated group begins the task of creating the draft document and building consensus based on the input from the group members. The main work is performed by a development team and brought to the WG for review and approval. Often, a paid consultant leads the development team and serves as the editor; although, this may be done on a volunteer basis. The development team may consist of just the editor or may include additional WG experts as needed.
 
 Early drafts can be incomplete, address certain features or areas of the work item, or be in a non-compliant format. The editor is responsible for ensuring that the document evolves into the correct format, as defined by [NTCIP 8002](https://ite-org.github.io/NTCIP-8002/), and that all necessary sections are drafted.
 
 The work to develop this draft can either follow the traditional process (e.g., using Word documents) or follow the online process described in [NTCIP 8008](https://ite-org.github.io/NTCIP-8008/). The editor is responsible for ensuring that the group's input is incorporated into the document and that the document is developed in a timely manner while maintaining a high quality.
+
+In the case of a patch of a document that uses the online process, the development team may release their pre-release as a user comment draft (UCD) for a minimum of 30 days. The WG can be scheduled to meet shortly after the UCD period concludes and then potentially approve the patch as new interim document for field release (IFR).
+
+!!! note
+    This potentially reduces the time for a formally approved patch to just over 30 days from the receipt of the comment. For example, a comment can be received and resolved by the development team in the same day and immediately posted on GitHub to start the user comment period. At the same time that the document is posted, a WG meeting is announced for the day after the UCD period concludes. The patch can potentially be approved by the WG at that meeting with the formal release reflected on the website that same day.
 
 #### Group collects and resolves comments {.body}
 
@@ -335,7 +337,7 @@ In addition to internal group discussions, the group is responsible for collecti
 !!! question
     I added a "-ucd" pre-release to be used as a warning of a pending approval period and asking for final comments with a minimum 30-day window. Is this appropriate?
 
-The group collects, organizes, and adjudicates all comments received during the commenting period. The comments may be editorial, technical, simple or substantial in nature. A comment may be “rejected” based on the consensus of the group. Some of the reasons that a comment may be rejected are that the group may disagree technically with the proposed change, the group may decide that the proposed change is out of scope for the work item being developed, or the comment may not be suitable because of other corrective actions taken by the group. A comment is “accepted” when it is the consensus of the group that the suggested change or issue is appropriate. Often, comments submitted include suggested changes to the text of the standard. Such changes are taken as recommendations but the group may accept the comment but modify the corrective measures suggested (i.e., "accepted as modified"). The adjudications of the comments must be posted on the GitHub repository, provided directly to the commenter(s), recorded otherwise within the NTCIP records, or some combination thereof.
+The development team collects, organizes, and proposes responses for all comments received during the commenting period. The comments may be editorial, technical, simple or substantial in nature. All proposed responses shall be reviewed by the WG for consensus. A comment may be “rejected” based on the consensus of the group. Some of the reasons that a comment may be rejected are that the group may disagree technically with the proposed change, the group may decide that the proposed change is out of scope for the work item being developed, or the comment may not be suitable because of other corrective actions taken by the group. A comment is “accepted” when it is the consensus of the group that the suggested change or issue is appropriate. Often, comments submitted include suggested changes to the text of the standard. Such changes are taken as recommendations but the group may accept the comment but modify the corrective measures suggested (i.e., "accepted as modified"). The adjudications of the comments must be posted on the GitHub repository, provided directly to the commenter(s), recorded otherwise within the NTCIP records, or some combination thereof.
 
 #### Group approves document for next stage {.body}
 
@@ -349,11 +351,7 @@ Once a group has consensus on the document and the document conforms to NTCIP 80
 - Pre-User Comment Draft (pUCD): [simple majority](general.md#terms)
 - Pre-Recommended Standard (pRS): [two-thirds (2/3s) majority](general.md#terms)
 - Pre-Interim Document for Field Release (pIFR): [two-thirds (2/3s) majority](general.md#terms)
-- Interim Document for Field Release (IFR) by a working group: [two-thirds (2/3s) majority](general.md#terms)
-- Interim Document for Field Release (IFR) by a maintenance group : [unanimity](general.md#terms)
-
-!!! question
-    Are we good with unanimity for the IFR by a maintenance group?
+- Interim Document for Field Release (IFR) by a working group (i.e., patch or minor version): [two-thirds (2/3s) majority](general.md#terms)
 
 If the vote passes, the document is advanced to the next stage. If the vote fails, the group will need to continue working on the document until consensus is achieved.
 
@@ -363,7 +361,9 @@ This section contains the procedures of the SDOs.
 
 #### SDOs distribute document {.body}
 
-At defined stages, the NTCIP SDOs distribute the document to the members of their organizations for industry review. The exact procedures are defined by the SDOs themselves.
+At defined stages, the NTCIP SDOs distribute the document to the members of their organizations for industry review. 
+
+The exact procedures for distribution of a traditional document are defined by the SDOs themselves. In the case of an online document, the UCD is considered distributed when its release on the website is updated to a "-ucd" pre-release version.
 
 #### Industry approves document as full standard {.body}
 
@@ -417,10 +417,10 @@ The basic IFR approval procedure is as follows:
     3. [WG collects and resolves comments](procedures.md#group-collects-and-resolves-comments) (resolution can include deferring issues to a future version)
     4. [WG approves document as IFR](procedures.md#group-approves-document-for-next-stage) (minor version)
 4. If patch version (i.e., backwards compatible with one or more corrections)
-    1. [Maintenance Group (MG) revises document](procedures.md#group-draftsrevises-document)
+    1. [Development Team revises document](procedures.md#group-draftsrevises-document)
     2. [SDOs distributes UCD document](procedures.md#sdos-distribute-document)
-    3. [MG collects and resolves comments](procedures.md#group-collects-and-resolves-comments) (resolution can include deferring issues to a future version)
-    4. [MG approves document as IFR](procedures.md#group-approves-document-for-next-stage) (patch version)
+    3. [Development Team collects and resolves comments](procedures.md#group-collects-and-resolves-comments) (resolution can include deferring issues to a future version)
+    4. [WG approves document as IFR](procedures.md#group-approves-document-for-next-stage) (patch version)
 5. [SDO publishes IFR](procedures.md#sdos-publish-document)
 6. A group or any of its parents may rescind one of its approved IFRs at any time (the version is retained in history but is marked as rescinded).
 

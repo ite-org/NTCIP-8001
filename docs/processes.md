@@ -116,10 +116,8 @@ The JC is responsible for:
 
 #### Quorum {.body}
 
-!!! question
-    Based on discussions; for review.
-
-    The prior version indicated 1/3rd of the voting membership with one voting member present from each of the NTCIP SDOs. This was changed to 2/3rds and two members from each SDO to align WG discussions.
+!!! question "NTCIP JC Discussion"
+    For review.
 
 A quorum is required for any formal action by the NTCIP JC. Quorum is established by a 2/3rds majority of the current voting membership with at least two (2) members from each of the three (3) membership categories (AASHTO, ITE, and NEMA). Alternates count towards the establishment of a quorum.
 
@@ -135,9 +133,6 @@ A quorum is required for any formal action by the NTCIP JC. Quorum is establishe
 
 #### Voting {.body}
 
-!!! question
-    Based on discussions; for review.
-
 In general, the NTCIP JC operates on a consensus basis (i.e., reasonable attempts are made to resolve all sustained objections). However, when needed to resolve conflicts and when required by adopted procedures, the NTCIP JC will undertake formal votes. Unless otherwise stated in detailed processes, decisions by the JC are made by [simple majority](general.md#terms). Detailed procedures for voting are defined in [NTCIP JC voting procedures](procedures.md#ntcip-jc-voting-procedures).
 
 ### Groups {.body}
@@ -149,42 +144,36 @@ In general, the NTCIP JC operates on a consensus basis (i.e., reasonable attempt
 
 #### Types of Groups {.body}
 
-Within the NTCIP effort, most work is performed within groups. Only the NTCIP JC may establish working groups. The NTCIP JC and its WGs may establish maintenance, advisory and ad-hoc groups as needed.
+!!! question "NTCIP JC Discussion"
+    For review.
 
-!!! question
-    Added to reflect discussions. Is this appropriate (especially maintenance groups)?
+Within the NTCIP effort, most work is performed within groups. Only the membership of the NTCIP JC may establish working groups. The chairs of the NTCIP JC and its WGs may establish advisory and ad-hoc groups as needed.
 
 1. **Working Groups** are formed for the task of developing one or more documents (e.g., standards, informational reports) to be published by the NTCIP.
-2. **Maintenance Groups** are formed for the task of quickly approving patches to published documents and triaging issues identified within existing publications.
-3. **Advisory Groups** are long-term groups formed to provide guidance and recommendations to its parent on issues that continually evolve (e.g., planning, coordination).
-4. **Ad-hoc Groups** are short-term groups formed to provide guidance and recommendations to its parent on specific issues that arise.
+2. **Advisory Groups** are long-term groups formed to provide guidance and recommendations to its parent on issues that continually evolve (e.g., planning, coordination).
+3. **Ad-hoc Groups** are short-term groups formed to provide guidance and recommendations to its parent on specific issues that arise.
 
-Working Groups are responsible for preparing NTCIP publications assigned to it by the NTCIP JC. A working group may approve minor version updates to IFR documents.
-
-Maintenance Groups are responsible for performing triage on issues submitted on published NTCIP documents to which it has been assigned. They should recommend an approach to addressing the issue and, when deemed necessary, may directly approve patches to the publication per defined procedures. Patches must be limited to those that do not require the addition of new content.
+Working Groups are responsible for preparing NTCIP publications assigned to it by the NTCIP JC. A working group may approve minor version updates to IFR documents. 
 
 !!! note
-    When timelines allow, it is preferable for a maintenance group to make a recommendation to its parent working group to ensure that the proposed solution is supported by the full working group.
+    Working Groups can appoint a development team to assist the Editor in preparing new drafts (pre-releases) of a document; however, even patches are reviewed by the full working group prior to creating a full release.
 
 Advisory and ad-hoc groups only provide advice on topics. The advice may be delivered in the form of an internal written report; however, all external publications of the NTCIP must be prepared by working groups.
 
 #### Establishment of groups {.body}
 
-!!! question
-    Can groups be established by the chair of the parent group or only through simple majority vote by the parent group? Or perhaps WG by majority vote and other groups by the chair?
+Working Groups are established by a [simple majority vote](general.md#terms) of the NTCIP JC. Advisory and ad-hoc groups are established by the chairs of the NTCIP JC and its WGs, respectively.
 
-Groups are established by a [simple majority vote](general.md#terms) by the parent group (i.e., either the NTCIP JC or one of its working groups).
+#### Membership in Working Groups {.body}
+
+!!! question
+    Based on discussions; for review.
 
 The NTCIP Coordinator is responsible for publicizing working groups to promote membership within the group whenever:
 
 - A working group is established,
 - Membership falls below defined thresholds, and
 - The working group is reactivated after being dormant for a period of time.
-
-#### Membership in Working Groups {.body}
-
-!!! question
-    Based on discussions; for review.
 
 There are three categories of members within NTCIP WGs: Voting members, observing members, and liaison members.
 
@@ -199,21 +188,6 @@ Each interest category must be assigned the same number of voting positions with
 When expressing interest in a working group, the participant must assert their interest category. Any member of a working group may appeal the validity of an interest category assertion of another member; in this case, the appeal must be considered by the working group co-chairs, the NTCIP JC chair, the NTCIP Coordinator, and the SDOs to make a final determination of the participant's interest category.
 
 NTCIP working group meetings must be open meetings that can be attended by any interested party. These parties are encouraged to register with the NTCIP Coordinator as observers or liaisons to participate in discussions and receive meeting announcements.
-
-#### Membership in Maintenance Groups {.body}
-
-!!! question
-    For review.
-
-Each maintenance group must be composed of the following voting membership interest categories:
-
-- Users (public sector / user community)
-- Producers (private product developers for the standard, including either side of an interface as discussed)
-- General Interest (neither of the above for that working group; this generally includes consultants and academics)
-
-Each interest category must be assigned the same number of voting positions within the maintenance group; the number of voting positions within the maintenance group and the individuals fulfilling those positions must be determined by the parent group (i.e., the NTCIP JC or a working group). 
-
-Maintenance group meetings can be called as soon as all maintenance group members are available without any formal public notice. Minutes or transcripts of the meetings must be made available to the public within 10 days of the meeting. 
 
 #### Membership in Advisory and Ad-hoc Groups {.body}
 
@@ -639,6 +613,8 @@ In concept, the process of creating a standard is straightforward: a specificati
 2. the need to consider the interests of all of the affected parties;
 3. the importance of establishing widespread community consensus; and
 4. the difficulty of evaluating the utility of a particular specification.
+ 
+All revisions should consider the questions raised in [Annex C](revision-guidance.md).
 
 #### Goals {.body}
 
