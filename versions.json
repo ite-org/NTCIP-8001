@@ -10,11 +10,16 @@
     "aliases": []
   },
   {
-    "version": "v2.0.0-alpha.6",
-    "title": "v2.0.0-alpha.6",
+    "version": "v2.0.0-ucd.1",
+    "title": "v2.0.0-ucd.1",
     "aliases": [
       "latest"
     ]
+  },
+  {
+    "version": "v2.0.0-alpha.6",
+    "title": "v2.0.0-alpha.6",
+    "aliases": []
   },
   {
     "version": "v2.0.0-alpha.5",
