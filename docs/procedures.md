@@ -347,9 +347,6 @@ Once a document has been approved for final release, the NTCIP SDOs must update 
 
 The procedure for approving an NTCIP standard is followed to produce a full standard with a Recommended Standard (RS) produced as an interim step. The procedure is as follows:
 
-!!! question
-    Replace the following with a GraphViz figure
-
 ```mermaid
 flowchart TB
     %% Left column
@@ -463,11 +460,8 @@ The basic IFR approval procedure is as follows:
 5. [SDO publishes IFR](procedures.md#sdos-publish-document)
 6. A group or any of its parents may rescind one of its approved IFRs at any time (the version is retained in history but is marked as rescinded).
 
-!!! question
-    Replace the following with a GraphViz figure
-
 ```mermaid
-flowchart LR
+flowchart TB
     n1_start((1))
     cont{Continue}
     revise[Revise<br/>Document]
