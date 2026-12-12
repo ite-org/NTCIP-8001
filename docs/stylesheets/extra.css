@@ -123,8 +123,8 @@ p.opt::before {
     color: black !important;
 }
 
-/* Preliminary - Orange */
-.status-badge.preliminary {
+/* UCD - Orange */
+.status-badge.ucd {
     background-color: #FFA500;
     /* Orange */
     color: black;
@@ -163,4 +163,13 @@ p.opt::before {
 /* Explicitly reset footnotes to decimal numbers */
 .md-typeset .footnote-list {
   list-style-type: decimal !important;
+}
+
+/* Icon colors */
+.checkmark {
+    color: green;
+}
+
+.xmark {
+    color: red;
 }

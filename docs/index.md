@@ -1,7 +1,7 @@
 #
 
 <div style="text-align: center; font-style: italic; font-weight: bold;">
-  Working Group Draft
+  User Comment Draft (UCD)
 </div>
 
 <div style="text-align: center; font-size: 1.5em; font-weight: bold;">
