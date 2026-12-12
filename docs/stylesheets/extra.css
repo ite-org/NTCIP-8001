@@ -123,8 +123,8 @@ p.opt::before {
     color: black !important;
 }
 
-/* Preliminary - Orange */
-.status-badge.preliminary {
+/* UCD - Orange */
+.status-badge.ucd {
     background-color: #FFA500;
     /* Orange */
     color: black;
